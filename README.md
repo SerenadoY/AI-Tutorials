@@ -73,7 +73,7 @@
 | [吴恩达 机器学习课程](https://www.bilibili.com/video/BV164411b7dx) | 经典入门课程（中文字幕） | CN/EN |
 | [Stanford CS229](https://cs229.stanford.edu/) | 斯坦福大学机器学习 | EN |
 | [ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 微软12周ML课程 | CN/EN |
-| [Scikit-learn 官方教程](https://scikit-learn.org/stable/tutorial/index.html) | sklearn 入门教程 | EN |
+| [Scikit-learn 官方教程](https://scikit-learn.org/stable/getting_started.html) | sklearn 入门教程 | EN |
 | [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) | Google 机器学习速成课程 | CN/EN |
 
 ### 核心算法
@@ -149,7 +149,7 @@
 
 | 资源 | 简介 |
 |------|------|
-| [LLM University](https://learn.llmuniversity.co/) | Cohere LLM课程 |
+| [LLM University](https://cohere.com/llmu) | Cohere LLM课程 |
 | [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | OpenAI API 最佳实践 |
 | [LangChain 官方教程](https://python.langchain.com/docs/get_started/introduction) | LangChain入门与进阶 |
 | [Prompt Engineering Guide](https://www.promptingguide.ai/) | Prompt工程指南 |
@@ -166,7 +166,7 @@
 |------|---------|
 | Attention Is All You Need (Transformer) | [图解Transformer](https://jalammar.github.io/illustrated-transformer/) |
 | BERT | [BERT详解](https://jalammar.github.io/illustrated-bert/) |
-| GPT系列 | [GPT-3文章](https://jalammar.github.io/how-gpt3-works-visualizations/) |
+| GPT系列 | [GPT-3文章](https://jalammar.github.io/how-gpt3-works-visualizations-animations/) |
 | RLHF | [图解RLHF](https://huggingface.co/blog/rlhf) |
 
 ---
@@ -180,7 +180,7 @@
 | [Stanford CS231n](http://cs231n.stanford.edu/) | 深度学习视觉 | EN |
 | [PyImageSearch](https://www.pyimagesearch.com/) | OpenCV实战教程 | EN |
 | [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision) | CV资源大全 | EN |
-| [The Ancient Secrets of CV](https://github.com/leblond-yu/Ancient-Secrets-of-Computer-Vision) | CV经典算法汇总 | CN/EN |
+| [Computer Vision Tutorial](https://github.com/zziz/awesome-computer-vision) | CV经典算法与论文汇总 | EN |
 
 ### 核心方向
 
@@ -214,10 +214,10 @@
 
 | 资源 | 简介 |
 |------|------|
-| [Generative AI with LLMs](https://www.coursera.org/specializations/generative-ai-with-llms) | DeepLearning.AI x AWS 生成式AI课程 |
+| [Generative AI with LLMs](https://www.coursera.org/learn/generative-ai-with-llms) | DeepLearning.AI x AWS 生成式AI课程 |
 | [Awesome Generative AI](https://github.com/steven2358/awesome-generative-ai) | 生成式AI资源大全 |
 | [Stable Diffusion 教程](https://stable-diffusion-art.com/tutorial/) | SD绘画教程 |
-| [ComfyUI 工作流](https://comfyui.xyz/) | 节点式SD工作流 |
+| [ComfyUI 工作流](https://www.comfy.org/) | 节点式SD工作流 |
 | [OpenAI API Docs](https://platform.openai.com/docs) | GPT API开发文档 |
 | [Anthropic Claude Docs](https://docs.anthropic.com/) | Claude API文档 |
 | [Google Gemini Docs](https://ai.google.dev/docs) | Gemini API文档 |
@@ -343,7 +343,7 @@
 | [Anthropic AI Safety](https://www.anthropic.com/research) | Anthropic安全研究 |
 | [OpenAI Safety](https://openai.com/safety/) | OpenAI安全页面 |
 | [AI Alignment Course](https://course.aisafetyfundamentals.com/alignment) | AI对齐课程 |
-| [Awesome AI Safety](https://github.com/ejhpetersen/awesome-ai-safety) | AI安全资源汇总 |
+| [AI Safety Info](https://www.aisafety.info/) | AI安全知识库 |
 | [Responsible AI Practices](https://ai.google/responsibilities/responsible-ai-practices/) | Google负责任AI实践 |
 
 ---
@@ -371,7 +371,7 @@
 |------|------|
 | [Kaggle Learn](https://www.kaggle.com/learn) | Kaggle官方教程 |
 | [Kaggle比赛列表](https://www.kaggle.com/competitions) | 参与实战竞赛 |
-| [Kaggle知识库](https://github.com/ShuaiW/kaggle-solution) | 竞赛方案汇总 |
+| [Kaggle Solutions](https://github.com/faridaragibov/kaggle-solutions) | 竞赛方案汇总 |
 | [30 Days of ML](https://www.kaggle.com/learn) | 30天ML挑战 |
 
 ---
