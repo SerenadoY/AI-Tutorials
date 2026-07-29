@@ -55,8 +55,8 @@
 
 | 资源 | 简介 | 类型 |
 |------|------|------|
-| [3Blue1Brown 线性代数](https://www.bilibili.com/video/BV1ys411472E) | 线性代数的本质（可视化） | 视频 |
-| [3Blue1Brown 微积分](https://www.bilibili.com/video/BV1qW411N7nX) | 微积分的本质（可视化） | 视频 |
+| [3Blue1Brown 线性代数](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) | 线性代数的本质（可视化） | 视频 |
+| [3Blue1Brown 微积分](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t) | 微积分的本质（可视化） | 视频 |
 | [3Blue1Brown 概率论](https://www.youtube.com/playlist?list=PLZHQObOWTQDOjmo3Y6ADm0Sc1AlY6dFZf) | 概率论可视化讲解 | 视频 |
 | [MIT 18.06 线性代数](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/) | Gilbert Strang 线性代数 | 课程 |
 | [Khan Academy 统计学](https://www.khanacademy.org/math/statistics-probability) | 可汗学院统计学 | 课程 |
