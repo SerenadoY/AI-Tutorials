@@ -96,7 +96,7 @@
 | [《统计学习方法》李航](https://book.douban.com/subject/10590856/) | 中文经典ML教材 |
 | [《机器学习》周志华（西瓜书）](https://book.douban.com/subject/26708119/) | 中文ML入门必读 |
 | [The Elements of Statistical Learning](https://hastie.su.domains/ElemStatLearn/) | ESL 统计学习经典 |
-| [Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/uploads/prod/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf) | Bishop PRML 经典教材 |
+| [Pattern Recognition and Machine Learning](https://www.microsoft.com/en-us/research/wp-content/uploads/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf) | Bishop PRML 经典教材 |
 | [Hands-On Machine Learning](https://github.com/ageron/handson-ml3) | Geron 实战机器学习 |
 
 ---
@@ -112,7 +112,7 @@
 | [Stanford CS224n](http://web.stanford.edu/class/cs224n/) | NLP与RNN/Transformer | EN |
 | [Fast.ai Practical Deep Learning](https://course.fast.ai/) | 实战派深度学习 | EN |
 | [d2l.ai《动手学深度学习》](https://d2l.ai/) | 李沐：理论与实践结合 | CN/EN |
-| [NYU Deep Learning (Yann LeCun)](https://cds.nyu.edu/deep-learning/) | Yann LeCun 深度学习课程 | EN |
+| [NYU Deep Learning (Yann LeCun)](https://atcold.github.io/NYU-DLSP21/) | Yann LeCun 深度学习课程 | EN |
 
 ### 神经网络基础
 
@@ -180,7 +180,6 @@
 | [Stanford CS231n](http://cs231n.stanford.edu/) | 深度学习视觉 | EN |
 | [PyImageSearch](https://www.pyimagesearch.com/) | OpenCV实战教程 | EN |
 | [Awesome Computer Vision](https://github.com/jbhuang0604/awesome-computer-vision) | CV资源大全 | EN |
-| [Computer Vision Tutorial](https://github.com/zziz/awesome-computer-vision) | CV经典算法与论文汇总 | EN |
 
 ### 核心方向
 
@@ -199,7 +198,7 @@
 
 | 资源 | 简介 | 语言 |
 |------|------|------|
-| [David Silver RL课程](https://www.davidsilver.uk/teaching/) | DeepMind强化学习经典 | EN |
+| [David Silver RL课程](https://davidstarsilver.wordpress.com/teaching/) | DeepMind强化学习经典 | EN |
 | [OpenAI Spinning Up](https://spinningup.openai.com/en/latest/) | OpenAI深度RL入门 | EN |
 | [Sutton & Barto 教材](http://incompleteideas.net/book/the-book-2nd.html) | RL圣经 | EN |
 | [动手学强化学习](https://hrl.boyuai.com/) | 中文RL实战教程 | CN |
@@ -218,8 +217,8 @@
 | [Awesome Generative AI](https://github.com/steven2358/awesome-generative-ai) | 生成式AI资源大全 |
 | [Stable Diffusion 教程](https://stable-diffusion-art.com/tutorial/) | SD绘画教程 |
 | [ComfyUI 工作流](https://www.comfy.org/) | 节点式SD工作流 |
-| [OpenAI API Docs](https://platform.openai.com/docs) | GPT API开发文档 |
-| [Anthropic Claude Docs](https://docs.anthropic.com/) | Claude API文档 |
+| [OpenAI API Docs](https://developers.openai.com/api/docs) | GPT API开发文档 |
+| [Anthropic Claude Docs](https://platform.claude.com/docs/en/intro) | Claude API文档 |
 | [Google Gemini Docs](https://ai.google.dev/docs) | Gemini API文档 |
 | [RAG from Scratch](https://github.com/langchain-ai/rag-from-scratch) | RAG从零实现 |
 
@@ -230,7 +229,7 @@
 | [Prompt Engineering Guide](https://www.promptingguide.ai/) | 最全面的Prompt工程指南 |
 | [Learn Prompting](https://learnprompting.org/) | 交互式Prompt学习 |
 | [Awesome Prompt Engineering](https://github.com/prompt-engineering/awesome-prompt-engineering) | Prompt工程资源 |
-| [OpenAI Prompt Guidelines](https://platform.openai.com/docs/guides/prompt-engineering) | OpenAI官方Prompt技巧 |
+| [OpenAI Prompt Guidelines](https://developers.openai.com/api/docs/guides/prompt-engineering) | OpenAI官方Prompt技巧 |
 
 ### 智能体 | AI Agents
 
@@ -252,7 +251,7 @@
 |------|------|
 | [PyTorch](https://pytorch.org/tutorials/) | 官方教程 + [动手学PyTorch](https://github.com/ShusenTang/Dive-into-DL-PyTorch) |
 | [TensorFlow](https://www.tensorflow.org/tutorials) | 官方教程 + [TensorFlow 2.x教程](https://github.com/czy36mengfei/tensorflow2_tutorials_chinese) |
-| [JAX](https://jax.readthedocs.io/en/latest/notebooks/quickstart.html) | Google JAX快速入门 |
+| [JAX](https://docs.jax.dev/en/latest/notebooks/quickstart.html) | Google JAX快速入门 |
 | [Keras](https://keras.io/guides/) | Keras官方指南 |
 
 ### NLP工具
@@ -300,9 +299,9 @@
 
 | 类别 | 工具 |
 |------|------|
-| 实验管理 | [MLflow](https://mlflow.org/), [Weights & Biases](https://wandb.ai/), [Neptune.ai](https://neptune.ai/) |
+| 实验管理 | [MLflow](https://mlflow.org/), [Weights & Biases](https://wandb.ai/) |
 | 模型部署 | [BentoML](https://docs.bentoml.com/), [Triton Inference Server](https://developer.nvidia.com/triton-inference-server), [ONNX Runtime](https://onnxruntime.ai/) |
-| 特征存储 | [Feast](https://docs.feast.dev/), [Tecton](https://www.tecton.ai/) |
+| 特征存储 | [Feast](https://docs.feast.dev/) |
 | 数据管道 | [Apache Airflow](https://airflow.apache.org/docs/), [Kubeflow](https://www.kubeflow.org/docs/) |
 | 模型监控 | [Evidently AI](https://www.evidentlyai.com/), [WhyLabs](https://whylabs.ai/) |
 
@@ -330,7 +329,7 @@
 | 资源 | 简介 |
 |------|------|
 | [Stanford EE364a Convex Optimization](https://stanford.edu/class/ee364a/) | Boyd凸优化课程 |
-| [Optimization for Machine Learning](https://www.cse.iitb.ac.in/~cs725/notes.html) | ML优化笔记 |
+| [Optimization for Machine Learning](https://www.cse.iitb.ac.in/~sunita/cs725/) | ML优化笔记 |
 
 ---
 
@@ -371,7 +370,7 @@
 |------|------|
 | [Kaggle Learn](https://www.kaggle.com/learn) | Kaggle官方教程 |
 | [Kaggle比赛列表](https://www.kaggle.com/competitions) | 参与实战竞赛 |
-| [Kaggle Solutions](https://github.com/faridaragibov/kaggle-solutions) | 竞赛方案汇总 |
+| [Kaggle Solutions](https://github.com/faridrashidi/kaggle-solutions) | 竞赛方案汇总 |
 | [30 Days of ML](https://www.kaggle.com/learn) | 30天ML挑战 |
 
 ---
@@ -394,7 +393,7 @@
 |------|------|
 | [Awesome Deep Learning Papers](https://github.com/terryum/awesome-deep-learning-papers) | 深度学习经典论文汇总 |
 | [The Annotated Transformer](https://nlp.seas.harvard.edu/2018/04/03/attention.html) | Transformer带注释实现 |
-| [LLM Leaderboard](https://chat.lmsys.org/?leaderboard) | Chatbot Arena 模型排行榜 |
+| [LLM Leaderboard](https://arena.ai/) | Chatbot Arena 模型排行榜 |
 | [Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) | 开源LLM排行榜 |
 
 ---
